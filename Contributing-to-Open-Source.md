@@ -29,7 +29,8 @@
 最后，您将做好准备将更改并入主工程，这是开发该项目的Fork的最后一步也是最重要的一步。请您打开GitHub.com上的[项目主页](https://github.com/HowyoungZhou/MinecraftSavesBackup)，在页面顶端您会看到一个包含您最近发布的分支的提示，您可以将这个分支提交到主工程。
 ![最近发布的分支的提示](https://github-images.s3.amazonaws.com/help/pull_requests/recently_pushed_branch.png)
 单击比较并发布Pull Request(Compare and Pull Request)按钮，您会跳转到一个讨论页，您可以输入题目和描述（可选）。提供大量有用的信息说明为什么要对您的Pull Request提起重视很重要的。我们会判断您的更改是否有意义并决定是否合并您的更改。
-![https://github-images.s3.amazonaws.com/help/pull_requests/pullrequest-send.png](发布Pull Request)
+![发布Pull Request](https://github-images.s3.amazonaws.com/help/pull_requests/pullrequest-send.png)
+输入完成后，点击创建Pull Request(Create pull request)即可发布您的Pull Request.
 ## 提示
 * [Fork](https://guides.github.com/activities/forking/)该项目库并将它克隆到本地。通过添加为远程的方式在本地连接到原来的"Upstream"库。经常从"Upstream"库Pull in改动以保持库最新，这样当你提交Pull request时，就不大可能发生合并冲突了。点击[这里](https://help.github.com/articles/syncing-a-fork)（英语）查看更多的指导细节。
 * 为你的编辑单独建立一个[分支](http://guides.github.com/overviews/flow/)。
